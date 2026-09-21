@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: linear-gradient(135deg, #fff0f7, #ffd9eb);
+    color: #5c3046;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MAIN INVITATION
+========================= */
+
+.invitation {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    overflow: hidden;
+    background: #fff9fc;
+    box-shadow: 0 0 40px rgba(190, 82, 135, 0.15);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+    padding: 80px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at top left, #ffd6e9, transparent 35%),
+        radial-gradient(circle at bottom right, #ffc1dc, transparent 35%),
+        #fff7fb;
+
+    position: relative;
+}
+
+.small-title {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #b65b85;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 10vw, 100px);
+    color: #d6538c;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.hero h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #7c3d5b;
+    margin-top: 10px;
+}
+
+.subtitle {
+    max-width: 550px;
+    margin-top: 25px;
+    line-height: 1.7;
+    color: #8c6174;
+}
+
+.birthday-date {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #b94f80;
+}
+
+.birthday-date span {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.birthday-date strong {
+    font-size: 55px;
+    color: #d6538c;
+}
+
+.location {
+    margin-top: 15px;
+    color: #765263;
+}
+
+.hero button {
+    margin-top: 30px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #d6538c;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px rgba(214, 83, 140, 0.3);
+
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: translateY(-3px);
+    background: #c7467e;
+}
+
+
+/* =========================
+   BUTTERFLIES
+========================= */
+
+.butterfly {
+    position: fixed;
+    z-index: 10;
+    pointer-events: none;
+    font-size: 35px;
+    opacity: 0.7;
+}
+
+.butterfly-1 {
+    top: 15%;
+    left: 8%;
+    animation: fly 5s ease-in-out infinite;
+}
+
+.butterfly-2 {
+    top: 55%;
+    right: 8%;
+    font-size: 28px;
+    animation: fly 7s ease-in-out infinite reverse;
+}
+
+.butterfly-3 {
+    bottom: 12%;
+    left: 15%;
+    font-size: 24px;
+    animation: fly 6s ease-in-out infinite;
+}
+
+@keyframes fly {
+
+    0% {
+        transform: translate(0, 0) rotate(-10deg);
+    }
+
+    50% {
+        transform: translate(20px, -25px) rotate(10deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(-10deg);
+    }
+}
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.details {
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.details h2,
+.countdown-section h2,
+.rsvp h2 {
+    font-size: 32px;
+    color: #b94f80;
+    margin-bottom: 20px;
+}
+
+.details > p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+    color: #765263;
+}
+
+.info-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.info-box {
+    padding: 30px 20px;
+    border-radius: 20px;
+    background: #fff0f7;
+    border: 1px solid #ffd1e3;
+
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(190, 82, 135, 0.12);
+}
+
+.info-box span {
+    font-size: 32px;
+}
+
+.info-box h3 {
+    margin-top: 12px;
+    color: #a84572;
+}
+
+.info-box p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #79566a;
+}
+
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.countdown-section {
+    padding: 80px 25px;
+    text-align: center;
+    background: #ffe6f0;
+}
+
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 600px;
+    margin: 40px auto 0;
+}
+
+.countdown div {
+    padding: 20px 10px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(190, 82, 135, 0.1);
+}
+
+.countdown strong {
+    display: block;
+    font-size: 35px;
+    color: #d6538c;
+}
+
+.countdown span {
+    font-size: 12px;
+    color: #8d6475;
+}
+
+
+/* =========================
+   RSVP
+========================= */
+
+.rsvp {
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.rsvp > p {
+    color: #856274;
+    margin-bottom: 30px;
+}
+
+#rsvpForm {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#rsvpForm input,
+#rsvpForm select,
+#rsvpForm textarea {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid #f0b9d0;
+    border-radius: 12px;
+    background: #fffafd;
+    color: #60394b;
+    font-family: inherit;
+    outline: none;
+}
+
+#rsvpForm input:focus,
+#rsvpForm select:focus,
+#rsvpForm textarea:focus {
+    border-color: #d6538c;
+    box-shadow: 0 0 0 3px rgba(214, 83, 140, 0.1);
+}
+
+#rsvpForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#rsvpForm button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #d6538c;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#rsvpForm button:hover {
+    background: #c7467e;
+    transform: translateY(-2px);
+}
+
+#rsvpMessage {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #b94f80;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: #d6538c;
+    color: white;
+    line-height: 1.8;
+}
+
+footer strong {
+    color: #fff1f7;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+    .hero {
+        min-height: 100svh;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .info-container {
+        grid-template-columns: 1fr;
+    }
+
+    .countdown {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .birthday-date strong {
+        font-size: 45px;
+    }
+
+    .butterfly {
+        font-size: 25px;
+    }
+}

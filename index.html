@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kim Ashley's 1st Birthday</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Butterflies -->
+    <div class="butterfly butterfly-1">🦋</div>
+    <div class="butterfly butterfly-2">🦋</div>
+    <div class="butterfly butterfly-3">🦋</div>
+
+    <!-- Main Invitation -->
+    <main class="invitation">
+
+        <!-- Welcome Section -->
+        <section class="hero">
+
+            <p class="small-title">YOU ARE INVITED TO</p>
+
+            <h1>Kim Ashley's</h1>
+
+            <h2>1st Birthday</h2>
+
+            <p class="subtitle">
+                A magical day filled with love, laughter & butterflies 🦋
+            </p>
+
+            <div class="birthday-date">
+                <span>DECEMBER</span>
+                <strong>22</strong>
+                <span>2026</span>
+            </div>
+
+            <p class="location">
+                📍 Pandi, Bulacan
+            </p>
+
+            <button id="openInvitation">
+                Open Invitation 💗
+            </button>
+
+        </section>
+
+
+        <!-- Details Section -->
+        <section class="details">
+
+            <h2>Let's Celebrate! 🎀</h2>
+
+            <p>
+                Join us as we celebrate the
+                <strong>1st Birthday</strong> of our precious
+                <strong>Kim Ashley Battala</strong>.
+            </p>
+
+            <div class="info-container">
+
+                <div class="info-box">
+                    <span>📅</span>
+                    <h3>Date</h3>
+                    <p>December 22, 2026</p>
+                </div>
+
+                <div class="info-box">
+                    <span>⏰</span>
+                    <h3>Time</h3>
+                    <p>2:00 AM</p>
+                </div>
+
+                <div class="info-box">
+                    <span>📍</span>
+                    <h3>Location</h3>
+                    <p>Pandi, Bulacan</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Countdown -->
+        <section class="countdown-section">
+
+            <h2>Counting Down To The Big Day 🦋</h2>
+
+            <div class="countdown">
+
+                <div>
+                    <strong id="days">00</strong>
+                    <span>Days</span>
+                </div>
+
+                <div>
+                    <strong id="hours">00</strong>
+                    <span>Hours</span>
+                </div>
+
+                <div>
+                    <strong id="minutes">00</strong>
+                    <span>Minutes</span>
+                </div>
+
+                <div>
+                    <strong id="seconds">00</strong>
+                    <span>Seconds</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RSVP -->
+        <section class="rsvp">
+
+            <h2>RSVP 💌</h2>
+
+            <p>
+                Please let us know if you can join us!
+            </p>
+
+            <form id="rsvpForm">
+
+                <input
+                    type="text"
+                    id="guestName"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="guestCount"
+                    placeholder="Number of Guests"
+                    min="1"
+                    required
+                >
+
+                <select id="attendance" required>
+
+                    <option value="">
+                        Will you attend?
+                    </option>
+
+                    <option value="Yes">
+                        Yes, I'll be there! 💗
+                    </option>
+
+                    <option value="No">
+                        Sorry, I can't make it.
+                    </option>
+
+                </select>
+
+                <textarea
+                    id="message"
+                    placeholder="Message for Kim Ashley (optional)"
+                ></textarea>
+
+                <button type="submit">
+                    Send RSVP 🦋
+                </button>
+
+            </form>
+
+            <p id="rsvpMessage"></p>
+
+        </section>
+
+        <!-- RSVP Guest List Section -->
+        <section class="rsvp-list-section" style="padding: 20px; text-align: center;">
+            <h2>Listahan ng mga Dadalo 📋</h2>
+            <div id="rsvpListContainer" style="max-width: 500px; margin: 0 auto; text-align: left;">
+                <p>Kumukuha ng listahan...</p>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                Made with love for
+                <strong>Kim Ashley Battala</strong> 💗
+            </p>
+
+            <p>
+                See you on her special day! 🦋
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
