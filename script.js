@@ -43,13 +43,38 @@ function updateCountdown() {
 updateCountdown();
 const timerInterval = setInterval(updateCountdown, 1000);
 
-// Smooth scroll para sa "Open Invitation" button
+// Background Audio + Smooth scroll para sa "Open Invitation" button
+const bgMusic = document.getElementById("bgMusic");
 const openBtn = document.getElementById("openInvitation");
+const toggleSoundBtn = document.getElementById("toggleSound");
+
 if (openBtn) {
-    openBtn.addEventListener("click", () => {
+    openBtn.addEventListener("click", async () => {
+        if (bgMusic) {
+            bgMusic.volume = 0.5;
+            try {
+                await bgMusic.play();
+                if (toggleSoundBtn) toggleSoundBtn.textContent = "🔊 Sound";
+            } catch (err) {
+                console.log("Audio play error:", err.name, err.message);
+            }
+        }
+
         const targetSection = document.getElementById("welcome") || document.querySelector(".details");
         if (targetSection) {
             targetSection.scrollIntoView({ behavior: "smooth" });
+        }
+    });
+}
+
+if (toggleSoundBtn && bgMusic) {
+    toggleSoundBtn.addEventListener("click", () => {
+        if (bgMusic.paused) {
+            bgMusic.play();
+            toggleSoundBtn.textContent = "🔊 Sound";
+        } else {
+            bgMusic.pause();
+            toggleSoundBtn.textContent = "🔇 Muted";
         }
     });
 }
